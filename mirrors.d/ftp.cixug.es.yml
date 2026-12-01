@@ -1,7 +1,6 @@
 ---
 name: ftp.cixug.es
 address:
-  ftp: ftp://ftp.cixug.es/almalinux/
   http: http://ftp.cixug.es/almalinux/
   https: https://ftp.cixug.es/almalinux/
 geolocation:
