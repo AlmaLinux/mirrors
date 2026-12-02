@@ -1,0 +1,14 @@
+---
+name: mirror.nogame-no.life
+address:
+  http: http://mirror.nogame-no.life/almalinux/
+  https: https://mirror.nogame-no.life/almalinux/
+update_frequency: 3h
+sponsor: TeamFelNull
+sponsor_url: https://felnull.dev/
+email: abuse@felnull.dev
+geolocation:
+  country: JP
+  state_province: Tokyo
+  city: Shinjuku
+...
