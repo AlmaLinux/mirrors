@@ -1,0 +1,14 @@
+---
+name: atl-mirror.hivelocity.almalinux.org
+address:
+  http: http://atl-mirror.hivelocity.almalinux.org/almalinux
+  https: https://atl-mirror.hivelocity.almalinux.org/almalinux
+geolocation:
+  country: US
+  state_province: Atlanta
+  city: Georgia
+update_frequency: 3h
+sponsor: Hivelocity Hosting
+sponsor_url: https://hivelocity.net/
+email: infra-team@almalinux.org
+...
