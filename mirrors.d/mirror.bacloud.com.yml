@@ -1,0 +1,20 @@
+---
+name: mirror.bacloud.com
+address:
+  http: http://mirror.bacloud.com/almalinux-mirror/
+  https: https://mirror.bacloud.com/almalinux-mirror/
+  rsync: rsync://mirror.bacloud.com/almalinux-mirror
+address_optional:
+  kitten:
+    http: http://mirror.bacloud.com/almalinux-kitten-mirror/
+    https: https://mirror.bacloud.com/almalinux-kitten-mirror/
+    rsync: rsync://mirror.bacloud.com/almalinux-kitten-mirror
+geolocation:
+  country: LT
+  state_province: Siauliai County
+  city: Siauliai
+update_frequency: 3h
+sponsor: UAB Bacloud
+sponsor_url: https://www.bacloud.com
+email: noc@bacloud.com
+...
