@@ -1,0 +1,17 @@
+---
+name: linux.kml.lol
+address:
+  http: http://linux.kml.lol/almalinux/
+  https: https://linux.kml.lol/almalinux/
+geolocation:
+  country: US
+  state_province: TX
+  city: Pampa
+update_frequency: 3h
+sponsor: MushyLand
+sponsor_url: https://kml.lol
+email: kittymushylove@gmail.com
+private: false
+monopoly: false
+asn: 13693
+...
