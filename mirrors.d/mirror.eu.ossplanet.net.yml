@@ -1,0 +1,17 @@
+---
+name: mirror.eu.ossplanet.net
+address:
+  http: http://mirror.eu.ossplanet.net/almalinux
+  https: https://mirror.eu.ossplanet.net/almalinux
+  rsync: rsync://mirror.eu.ossplanet.net/almalinux
+update_frequency: 2h
+sponsor: OSSPlanet OpenSource Hosting Service
+sponsor_url: https://ossplanet.net/
+email: apply@ossplanet.net
+geolocation:
+  country: FI
+  state_province: Uusimaa
+  city: Helsinki
+private: false
+monopoly: false
+...
