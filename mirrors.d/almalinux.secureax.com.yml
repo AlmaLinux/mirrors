@@ -1,7 +1,7 @@
 ---
-name: almalinux.secureax.com
+name: mirror.secureax.com
 address:
-  http: http://almalinux.secureax.com/
+  http: http://mirror.secureax.com/almalinux/
 geolocation:
   country: SG
   state_province: Singapore
