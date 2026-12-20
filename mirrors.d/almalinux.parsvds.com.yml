@@ -1,7 +1,7 @@
 ---
-name: mirror.parsvds.com
+name: almalinux.parsvds.com
 address:
-  https: https://mirror.parsvds.com/almalinux
+  https: https://almalinux.parsvds.com/
 update_frequency: 3h
 sponsor: ParsVDS
 sponsor_url: https://parsvds.com
