@@ -1,0 +1,12 @@
+---
+name: almalinux.parsvds.com
+address:
+  https: https://almalinux.parsvds.com/
+update_frequency: 3h
+sponsor: ParsVDS
+sponsor_url: https://parsvds.com
+email: mohsen.shariati1988@gmail.com
+geolocation:
+  country: IR
+  state_province: Tehran
+  city: Tehran
