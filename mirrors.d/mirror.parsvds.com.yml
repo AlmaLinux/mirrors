@@ -1,0 +1,12 @@
+---
+name: mirror.parsvds.com
+address:
+  https: https://mirror.parsvds.com/almalinux
+update_frequency: 3h
+sponsor: ParsVDS
+sponsor_url: https://parsvds.com
+email: parsvds.s@gmail.com
+geolocation:
+  country: IR
+  state_province: Tehran
+  city: Tehran
