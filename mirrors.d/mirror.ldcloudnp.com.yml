@@ -1,0 +1,21 @@
+
+---
+name: mirror.ldcloudnp.com
+
+address:
+  https: https://mirror.ldcloudnp.com/almalinux
+
+update_frequency: 6h
+
+sponsor: LD Cloud
+sponsor_url: https://ldcloudnp.com
+
+email: support@ldgroups.com
+
+geolocation:
+  country: NP
+  state_province: Bagmati Province
+  city: Kathmandu
+
+private: false
+monopoly: false
