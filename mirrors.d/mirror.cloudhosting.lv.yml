@@ -1,0 +1,14 @@
+---
+name: mirror.cloudhosting.lv
+address:
+  http: http://mirror.cloudhosting.lv/almalinux/
+  https: https://mirror.cloudhosting.lv/almalinux/
+geolocation:
+  country: LV
+  state_province: Riga
+  city: Riga
+update_frequency: 3h
+sponsor: CloudHosting SIA
+sponsor_url: https://www.cloudhosting.lv/
+email: info@cloudhosting.lv
+...
