@@ -1,0 +1,28 @@
+---
+name: mirror.shomepower.com
+
+address:
+  http: http://mirror.shomepower.com/almalinux/
+  https: https://mirror.shomepower.com/almalinux/
+  rsync: rsync://mirror.shomepower.com/almalinux/
+
+address_optional:
+  kitten:
+    http: http://mirror.shomepower.com/almalinux-kitten/
+    https: https://mirror.shomepower.com/almalinux-kitten/
+    rsync: rsync://mirror.shomepower.com/almalinux-kitten/
+
+update_frequency: 1h
+sponsor: Sho-Me Power Electric Cooperative
+sponsor_url: https://www.shomepower.com/
+email: mirroradmin@shomepower.com
+
+geolocation:
+  country: us
+  state_province: Missouri
+  city: Marshfield
+  
+asn: 55140
+
+private: false
+monopoly: false
